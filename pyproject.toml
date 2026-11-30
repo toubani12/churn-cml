@@ -1,0 +1,26 @@
+[project]
+name = "churn-cml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "BADR EDDINE TOUBANI", email = "158719657+toubani12@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "imbalanced-learn>=0.14,<0.15",
+    "joblib>=1.4",
+    "matplotlib>=3.7",
+    "numpy>=2,<3",
+    "pandas>=2,<3",
+    "scikit-learn>=1.7,<1.8",
+    "scipy>=1.11,<2",
+    "seaborn>=0.12",
+]
+
+[project.scripts]
+churn-cml = "churn_cml:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
